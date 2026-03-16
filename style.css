@@ -1,0 +1,359 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background-image: url(buger\ home\ page.jpg);
+background-position: center;
+background-repeat: no-repeat;
+background-size: cover;
+border-bottom: 20px;
+}
+
+a{
+text-decoration:none;
+color:#333;
+}
+
+
+.header{
+background-size:cover;
+background-position:center;
+height:90vh;
+}
+
+.food{
+max-width:1300px;
+margin:auto;
+padding:25px;
+}
+
+/* NAVBAR */
+
+.navbar{
+display:flex;
+align-items:center;
+justify-content:space-between;
+position: relative;
+top:0;
+left: 0;
+z-index:1000;
+}
+
+nav{
+flex:1;
+text-align:right;
+}
+
+nav ul{
+list-style:none;
+}
+
+nav ul li{
+display:inline-block;
+margin-right:25px;
+color: lch(0% 0 0 / 0.744);
+}
+
+nav ul li a{
+font-weight:500;
+transition:0.3s;
+color: white;
+font-weight: 500;
+text-decoration: double;
+}
+
+nav ul li a:hover{
+color:#ff523b;
+}
+
+/* HERO ROW */
+
+.row{
+display:flex;
+align-items:center;
+justify-content:space-between;
+flex-wrap:wrap;
+margin-top:60px;
+}
+
+.col-2{
+flex-basis:50%;
+min-width:300px;
+}
+
+.col-2 img{
+width:100%;
+max-width:450px;
+}
+
+.col-2 h1{
+font-size:50px;
+line-height:60px;
+margin:25px 0;
+color:white;
+}
+
+.col-2 p{
+color:#eee;
+}
+
+/* BUTTON */
+
+.btn{
+display:inline-block;
+background:#ff523b;
+color:#fff;
+padding:10px 30px;
+border-radius:30px;
+margin-top:20px;
+transition:0.3s;
+}
+
+.btn:hover{
+background:#563434;
+}
+
+/*  APPETIZER RECIPES */
+
+.small-container{
+max-width:1200px;
+margin:auto;
+padding:40px 25px;
+}
+
+/* SECTION TITLE */
+
+.title{
+text-align:center;
+font-size:32px;
+margin-bottom:50px;
+position:relative;
+}
+
+.title::after{
+content:"";
+background:#ff523b;
+width:80px;
+height:4px;
+border-radius:5px;
+position:absolute;
+bottom:-10px;
+left:50%;
+transform:translateX(-50%);
+}
+
+/* MENU GRID */
+
+.menu{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+}
+
+/* FOOD CARD */
+
+.card{
+background:white;
+padding:15px;
+border-radius:10px;
+text-align:center;
+box-shadow:0 5px 10px rgba(0,0,0,0.1);
+transition:0.4s;
+}
+
+.card img{
+width:100%;
+height:180px;
+object-fit:cover;
+border-radius:8px;
+transition:0.4s;
+}
+
+.card h3{
+margin-top:10px;
+}
+
+.card a{
+display:inline-block;
+margin-top:8px;
+color:#ff523b;
+font-weight:500;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 15px 30px rgba(0,0,0,0.2);
+}
+
+.card:hover img{
+transform:scale(1.08);
+}
+
+/* MAIN FOOD SECTION */
+
+.main-food{
+background:#f6f6f6;
+padding:60px 0;
+}
+
+/* SMOOTHIE SECTION */
+.smoothie{
+max-width:1200px;
+margin:auto;
+padding:40px 25px;
+}
+.smoothie p{
+    text-align: center;
+    overflow: hidden;
+    color: red;
+}
+
+.menu{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+}
+
+
+.smoothie .card{
+height:100%;
+display:flex;
+flex-direction:column;
+justify-content:flex-start;
+}
+
+.card{
+background:white;
+padding:15px;
+border-radius:10px;
+text-align:center;
+box-shadow:0 5px 10px rgba(0,0,0,0.1);
+transition:0.4s;
+}
+
+.card h3{
+margin-top:10px;
+}
+
+.card img{
+  width:80%;
+  height: 200px;
+  object-fit: contain;
+  border-radius: 8px;
+  display: block;
+}
+
+
+
+button{
+background:#ff523b;
+color:white;
+border:none;
+padding:12px 28px;
+border-radius:25px;
+margin-top:20px;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+background:#563434;
+}
+
+/* FOOTER (CHOSEN PREMIUM DESIGN) */
+
+.footer-container{
+    background: #111;
+    color: #888;
+    padding: 80px 25px 40px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 50px;
+    max-width: 100%; /* Overriding original max-width for better background spread */
+}
+
+.footer-col h3{
+    color: white;
+    margin-bottom: 25px;
+    font-size: 1.5rem;
+}
+
+.footer-col p{
+    line-height: 1.8;
+}
+
+.footer-col ul{
+    list-style: none;
+}
+
+.footer-col ul li{
+    margin-bottom: 12px;
+}
+
+.footer-col ul li a{
+    color: #888;
+    transition: 0.3s;
+}
+
+.footer-col ul li a:hover{
+    color: #ff523b;
+    padding-left: 5px;
+}
+
+.socials{
+    display: flex;
+    gap: 20px;
+}
+
+.socials i{
+    font-size: 1.5rem;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.socials i:hover{
+    color: #ff523b;
+    transform: translateY(-5px);
+}
+
+.copyright{
+margin-top:20px;
+font-size:14px;
+color:#aaa;
+}
+
+
+
+/* MOBILE RESPONSIVE */
+
+@media(max-width:768px) {
+
+.row{
+flex-direction:column;
+text-align:center;
+}
+
+.col-2 h1{
+font-size:35px;
+}
+
+nav ul{
+display:block;
+margin-top:10px;
+}
+
+nav ul li{
+display:block;
+margin:10px 0;
+}
+
+.navbar{
+flex-direction:column;
+}
+
+}
